@@ -7,3 +7,7 @@
 [Glasses Item Based On This](https://www.dreamstime.com/sunglasses-pixel-icon-black-white-background-pixel-glasses-sign-thug-life-meme-glasses-flat-style-sunglasses-pixel-icon-black-image199467967)
 
 [Notebook Item Based On This](https://www.shutterstock.com/image-vector/pixel-art-notebook-icon-vector-design-1493760341)
+
+[Door Based On This](https://www.shutterstock.com/image-vector/wooden-door-pixel-art-wood-vector-1764916151)
+
+[Wooden Floor Tile Used](https://opengameart.org/content/pixel-art-wood-tiles)
