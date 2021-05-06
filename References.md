@@ -1,6 +1,10 @@
 # Coding
 [2D Top-Down Movement & Animation](https://youtu.be/whzomFgjT50)
 
+[2D Lighting](https://www.youtube.com/watch?v=nkgGyO9VG54)
+
+[Dialogue Boxes](https://www.youtube.com/watch?v=7KNQYPcx-uU&t=1537s)
+
 # Art
 [Tilemap Used](https://www.kenney.nl/assets/roguelike-modern-city)
 
