@@ -17,3 +17,5 @@
 [Wooden Floor Tile Used](https://opengameart.org/content/pixel-art-wood-tiles)
 
 [Tilemap Where The Player Sprite Came From](https://www.kenney.nl/assets/rpg-urban-pack)
+
+[Furniture](https://opengameart.org/content/roguelikerpg-pack-1700-tiles)
