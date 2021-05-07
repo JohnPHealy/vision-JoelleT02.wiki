@@ -11,6 +11,8 @@
 
 [Background Music](https://youtu.be/BKCsH8mQ-lM)
 
+[Changing URP Values Via Scripting](https://answers.unity.com/questions/1675097/universal-render-pipeline-2d-light-how-to-change-c.html)
+
 # Art
 [Tilemap Used](https://www.kenney.nl/assets/roguelike-modern-city)
 
