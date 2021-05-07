@@ -13,4 +13,9 @@ Around this time, I also messed around with lighting and got a simple point ligh
 
 ![](https://media.discordapp.net/attachments/350688069579440138/839545146995114044/unknown.png)
 
+# Textboxes & Item Collection
+After the playtest session, I decided that having the player wander around aimlessly trying to find notes that would lead them to their glasses would become frustrating after a while, and as such got to work on not only making the notes collectible, but also having their dialogue boxes lead to other notes.
+
+The aim of the game now was to find these notes in a certain order, and once all of them were found the glasses would spawn. One note would be hidden in each room, and would point to another note once found. In order to keep continuity, I used a script to make all the notes expect the first one inactive once the game began, and had them become active once a certain amount of notes were picked up.
+
 
