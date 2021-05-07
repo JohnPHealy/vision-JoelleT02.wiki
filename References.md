@@ -5,6 +5,10 @@
 
 [Dialogue Boxes](https://www.youtube.com/watch?v=7KNQYPcx-uU&t=1537s)
 
+[Health Bar](https://youtu.be/BLfNP4Sc_iA)
+
+[Start Menu](https://youtu.be/zc8ac_qUXQY)
+
 # Art
 [Tilemap Used](https://www.kenney.nl/assets/roguelike-modern-city)
 
@@ -18,4 +22,8 @@
 
 [Tilemap Where The Player Sprite Came From](https://www.kenney.nl/assets/rpg-urban-pack)
 
+[Dialogue Box Sprite](https://www.dropbox.com/s/ldywy2ssyx976gl/Unity%20Text%20Box%20Tutorial.zip?dl=0)
+
 [Furniture](https://opengameart.org/content/roguelikerpg-pack-1700-tiles)
+
+[Health Bar Sprite](https://github.com/Brackeys/Health-Bar/tree/master/Health%20Bar/Assets/Sprites)
